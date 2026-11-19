@@ -316,18 +316,18 @@ async function loadEager(doc) {
 
   const martechLoadedPromise = !IS_EDITOR && initMartech(
     {
-      datastreamId: 'd73be188-bc37-4ede-a5da-8aa7cd1e343b',
-      orgId: '138A07885EE042D20A495CFA@AdobeOrg',
+      datastreamId: '86e25ef5-72b5-4b85-af22-65ed0457c50f',
+      orgId: '908936ED5D35CC220A495CD4@AdobeOrg',
       defaultConsent: 'in',
       edgeConfigOverrides: {
         com_adobe_target: {
-          propertyToken: '2375354b-3ff1-6d5d-1304-7c38fccd590b',
+          propertyToken: '8cd7a5f7-86e9-9260-48e9-aaf5b5122528',
         },
       },
     },
     {
       personalization: personalizationEnabled,
-      launchUrls: ['https://assets.adobedtm.com/ace20f3fb313/d4fa519d75cf/launch-452113bfea88.min.js'],
+      launchUrls: [],
       // Decision scopes + selector mapping are auto-discovered from section-metadata
       // `mbox` rows (server-rendered as `data-mbox` attributes), so no hardcoded
       // config is needed here. See the plugins/martech README,
